@@ -4,7 +4,7 @@ title: Single-atom catalysts on carbon nitride
 description: Periodic DFT of metal atoms anchored on two-dimensional carbon nitride for the hydrogen evolution reaction.
 img: assets/img/research/sac-cn.png
 importance: 2
-category: current work
+category: Current work
 ---
 
 **Qatar University, ongoing.** A periodic DFT study of single transition-metal atoms anchored on two-dimensional carbon nitride as catalysts for the hydrogen evolution reaction (HER).

@@ -4,7 +4,7 @@ title: Trustworthy machine learning for perovskite oxides
 description: Leakage-free models for 4,914 ABO₃ compositions, with conformal uncertainty and DFT re-checks.
 img: assets/img/research/perovskite.png
 importance: 4
-category: earlier projects
+category: Earlier projects
 ---
 
 **KFUPM, MSc research.** Composition-based machine-learning models for the formation energy, electronic gap and oxygen-vacancy formation energy of 4,914 ABO<sub>3</sub> perovskite compositions.

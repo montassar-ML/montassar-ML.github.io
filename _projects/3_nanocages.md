@@ -4,7 +4,7 @@ title: Nanocage catalysts for water splitting
 description: Single-, dual- and hetero dual-atom metals on B₁₂N₁₂ and Ca₁₂O₁₂ nanocages, screened with DFT and machine learning.
 img: assets/img/research/nanocage.png
 importance: 3
-category: earlier projects
+category: Earlier projects
 ---
 
 **KFUPM, 2024–2026.** Small inorganic nanocages such as B<sub>12</sub>N<sub>12</sub> and Ca<sub>12</sub>O<sub>12</sub> offer well-defined anchoring sites for isolated metal atoms. This series of DFT studies asked how the choice of metal, and a single- versus dual-atom arrangement, changes hydrogen adsorption and catalytic activity.

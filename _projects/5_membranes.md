@@ -4,7 +4,7 @@ title: Machine learning for nanofiltration membranes
 description: Predicting how graphene-oxide-modified polyamide membranes treat industrial wastewater.
 img: assets/img/research/membrane.png
 importance: 5
-category: earlier projects
+category: Earlier projects
 ---
 
 **KFUPM.** A machine-learning model of nanofiltration performance for polyamide membranes modified with graphene oxide derived from waste, aimed at a smart, portable water treatment unit. Published in *RSC Advances* (2026).

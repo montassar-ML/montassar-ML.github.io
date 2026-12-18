@@ -96,6 +96,22 @@ layout: default
   </ol>
 </section>
 
+<section class="section future">
+  <div class="section-head reveal">
+    <h2 class="section-title">Future research</h2>
+    <a class="more-link" href="{{ '/outlook/' | relative_url }}">Read the short review &rarr;</a>
+  </div>
+  <p class="future-lead reveal">Machine-learned potentials now stand in for DFT in most of a catalysis study, and language-model agents can drive the whole workflow. What they still lack is a reliable sense of when they are wrong. That is the problem I want to work on next.</p>
+  <div class="themes">
+    {% for f in h.future %}
+      <div class="theme reveal" style="--d: {{ forloop.index0 | times: 80 }}ms">
+        <h3>{{ f.title }}</h3>
+        <p>{{ f.text }}</p>
+      </div>
+    {% endfor %}
+  </div>
+</section>
+
 <section class="section">
   <div class="section-head reveal">
     <h2 class="section-title">Selected publications</h2>

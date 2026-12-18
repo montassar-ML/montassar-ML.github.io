@@ -4,7 +4,7 @@ title: Ionic liquids in MOF photocatalysts
 description: How ionic liquids change a porous photocatalyst for solar hydrogen, screened with COSMO-RS and DFT.
 img: assets/img/research/il-mof.png
 importance: 1
-category: current work
+category: Current work
 ---
 
 **Qatar University, since June 2026.** Part of a Qatar University and Sultan Qaboos University project on AI-assisted design of ionic-liquid-engineered metal–organic frameworks (MOFs) and MOF-derived photocatalysts for solar hydrogen production.

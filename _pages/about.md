@@ -1,6 +1,6 @@
 ---
 layout: home
-title: about
+title: About
 permalink: /
 kicker: Computational chemistry · Machine learning · Hydrogen energy
 # IDENTITY LINE: the hero shows subtitle_lead + a rotating word.

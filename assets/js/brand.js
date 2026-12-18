@@ -72,7 +72,9 @@
   var W = 0, H = 0, dpr = 1, nodes = [], edges = [], metals = [], protons = [], bubbles = [];
   var mouse = { x: -9999, y: -9999 };
   var running = true, last = 0;
-  var COL = { bond: "rgba(95,212,201,0.16)", node: "rgba(154,168,181,0.55)", copper: "#E8A15C", teal: "#5FD4C9" };
+  var cs = getComputedStyle(document.querySelector(".hero") || document.documentElement);
+  function cv(n, f) { var v = cs.getPropertyValue(n).trim(); return v || f; }
+  var COL = { bond: cv("--canvas-bond", "rgba(95,212,201,0.16)"), node: cv("--canvas-node", "rgba(154,168,181,0.55)"), copper: cv("--canvas-metal", "#E8A15C"), teal: cv("--canvas-h", "#5FD4C9"), glow: cv("--canvas-glow", "232,161,92") };
 
   function build() {
     var rect = canvas.getBoundingClientRect();
@@ -166,7 +168,7 @@
     metals.forEach(function (m) {
       var pulse = 1 + Math.sin(time * 2 + m.ph) * 0.08 + (m.flash || 0) * 0.6;
       var g = ctx.createRadialGradient(m.x, m.y, 0, m.x, m.y, 34 * pulse);
-      g.addColorStop(0, "rgba(232,161,92,0.55)"); g.addColorStop(1, "rgba(232,161,92,0)");
+      g.addColorStop(0, "rgba(" + COL.glow + ",0.55)"); g.addColorStop(1, "rgba(" + COL.glow + ",0)");
       ctx.fillStyle = g; ctx.beginPath(); ctx.arc(m.x, m.y, 34 * pulse, 0, 6.283); ctx.fill();
       ctx.fillStyle = COL.copper; ctx.beginPath(); ctx.arc(m.x, m.y, 8.5, 0, 6.283); ctx.fill();
       ctx.fillStyle = "rgba(255,255,255,0.55)"; ctx.beginPath(); ctx.arc(m.x - 2.6, m.y - 2.6, 2.4, 0, 6.283); ctx.fill();
@@ -174,13 +176,13 @@
     protons.forEach(function (p) {
       var x = p.x, y = p.y;
       if (p.bound) { var k = p === protons.find(function (q) { return q.bound === p.bound; }) ? -1 : 1; x = p.bound.x + k * 9; y = p.bound.y - 12; }
-      ctx.strokeStyle = COL.teal; ctx.lineWidth = 1.6; ctx.fillStyle = "rgba(95,212,201,0.18)";
+      ctx.strokeStyle = COL.teal; ctx.lineWidth = 1.6; ctx.fillStyle = "rgba(255,255,255,0.08)";
       ctx.beginPath(); ctx.arc(x, y, 3.6, 0, 6.283); ctx.fill(); ctx.stroke();
     });
     bubbles.forEach(function (b) {
       ctx.globalAlpha = Math.max(0, b.life);
       var dx = Math.cos(b.rot) * 5, dy = Math.sin(b.rot) * 5;
-      ctx.strokeStyle = COL.teal; ctx.lineWidth = 1.8; ctx.fillStyle = "rgba(95,212,201,0.25)";
+      ctx.strokeStyle = COL.teal; ctx.lineWidth = 1.8; ctx.fillStyle = "rgba(255,255,255,0.12)";
       ctx.beginPath(); ctx.arc(b.x - dx, b.y - dy, 4.5, 0, 6.283); ctx.fill(); ctx.stroke();
       ctx.beginPath(); ctx.arc(b.x + dx, b.y + dy, 4.5, 0, 6.283); ctx.fill(); ctx.stroke();
       ctx.globalAlpha = 1;

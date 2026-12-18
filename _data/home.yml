@@ -40,3 +40,11 @@ timeline:
   - when: 2019 – 2022
     title: BSc in Chemistry
     where: University of Sfax · Tunisia
+
+future:
+  - title: Foundation potentials you can trust
+    text: Fine-tuning MACE-type models on small, actively chosen DFT sets for surfaces, adsorbates and barriers, the regions universal potentials soften.
+  - title: Porous catalysts in the data
+    text: Bringing ionic-liquid-loaded MOFs and single-atom sites on carbon nitride into machine-learning datasets, which cover them poorly today.
+  - title: Agents with honest uncertainty
+    text: Language-model agents that run CP2K, ORCA and MLIPs, and attach conformal uncertainty to every candidate they propose.
