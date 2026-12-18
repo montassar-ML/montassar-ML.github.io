@@ -1,0 +1,171 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Future research | Montassar T. Bouzidi </title> <meta name="author" content="Montassar T. Bouzidi"> <meta name="description" content="A short review of machine-learned interatomic potentials, language models and AI agents for computational catalysis, and where my own work is heading."> <meta name="keywords" content="Montassar Bouzidi, Montassar T. Bouzidi, computational chemistry, density functional theory, DFT, machine learning, hydrogen evolution, single-atom catalysts, metal-organic frameworks, ionic liquids, COSMO-RS, Qatar University"> <meta property="og:site_name" content="Montassar T. Bouzidi"> <meta property="og:type" content="website"> <meta property="og:title" content="Montassar T. Bouzidi | Future research"> <meta property="og:url" content="https://montassar-ml.github.io/outlook/"> <meta property="og:description" content="A short review of machine-learned interatomic potentials, language models and AI agents for computational catalysis, and where my own work is heading."> <meta property="og:image" content="https://montassar-ml.github.io/assets/img/og-card.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Future research"> <meta name="twitter:description" content="A short review of machine-learned interatomic potentials, language models and AI agents for computational catalysis, and where my own work is heading."> <meta name="twitter:image" content="https://montassar-ml.github.io/assets/img/og-card.png"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Montassar T. Bouzidi"
+        },
+        "url": "https://montassar-ml.github.io/outlook/",
+        "@type": "WebSite",
+        "description": "A short review of machine-learned interatomic potentials, language models and AI agents for computational catalysis, and where my own work is heading.",
+        "headline": "Future research",
+        
+        "sameAs": [null,"https://www.linkedin.com/in/montassar-t-bouzidi-60a101206","https://github.com/montassar-ML"],
+        
+        "name": "Montassar T. Bouzidi",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 1100px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.png?v=c019df61b11dec8ffdd296bfca17ca0a"> <link rel="apple-touch-icon" href="/assets/img/favicon.png?v=c019df61b11dec8ffdd296bfca17ca0a"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://montassar-ml.github.io/outlook/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <link rel="stylesheet" href="/assets/al_email_protect/css/email-protect.css"> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Montassar T. Bouzidi </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item "> <a class="nav-link" href="/code/">Code </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Future research</h1> <p class="post-description">A short review of machine-learned interatomic potentials, language models and AI agents for computational catalysis, and where my own work is heading.</p> </header> <article> <div class="review"> <p>Machine-learned interatomic potentials have become accurate and general enough to stand in for density functional theory in most of the slow, repetitive parts of a catalysis study, provided they are checked and, where it matters, fine-tuned. Language models and agents now link those potentials, databases and DFT codes into workflows that run with little human input. Their scientific value still depends on the same validation a careful computational chemist would apply by hand. This page summarises the evidence behind both statements and the open problems I want to work on.</p> <h2 id="machine-learned-interatomic-potentials">Machine-learned interatomic potentials</h2> <h3 id="from-descriptors-to-equivariant-networks">From descriptors to equivariant networks</h3> <p>The idea of fitting a neural network to a high-dimensional potential-energy surface, atom by atom, goes back to <a href="https://doi.org/10.1103/PhysRevLett.98.146401" rel="external nofollow noopener" target="_blank">Behler and Parrinello 2007</a> (not read in full), and message-passing networks such as <a href="https://doi.org/10.1063/1.5019779" rel="external nofollow noopener" target="_blank">SchNet</a> (not read in full) learned the atomic environment directly from coordinates. The step that made these models practical for catalysis was building rotational symmetry into the network. <a href="https://doi.org/10.1038/s41467-022-29939-5" rel="external nofollow noopener" target="_blank">NequIP</a> uses E(3)-equivariant features and reaches state-of-the-art force errors with about 1,000 training structures. For liquid water it gave a force RMSE of 12.5 meV/Å from 133 structures, against 40.4 meV/Å for DeepMD trained on 133,500. The same work fitted formate dehydrogenation on Cu(110) from 2,500 structures. <a href="https://doi.org/10.1038/s41467-023-36329-y" rel="external nofollow noopener" target="_blank">Allegro</a> (not read in full) keeps equivariance but makes the model strictly local so that it parallelises, and its authors ran a 100-million-atom simulation. <a href="https://doi.org/10.52202/068431-0830" rel="external nofollow noopener" target="_blank">MACE</a> reaches similar accuracy with higher-body-order (four-body) messages, which cuts the number of message-passing layers to two and makes the model faster to train and evaluate.</p> <h3 id="universal-potentials-and-their-limits">Universal potentials and their limits</h3> <p>Once the architectures were data-efficient, the field trained them on whole materials databases. <a href="https://doi.org/10.1038/s42256-023-00716-3" rel="external nofollow noopener" target="_blank">CHGNet</a> was trained on MPtrj, 1,580,395 configurations from Materials Project relaxations. On held-out materials it reached 30 meV/atom in energy and 77 meV/Å in forces, and it uses predicted magnetic moments as a proxy for charge state. <a href="https://doi.org/10.1038/s43588-022-00349-3" rel="external nofollow noopener" target="_blank">M3GNet</a> (not read in full) covered the periodic table with a similar strategy. The GNoME project at Google DeepMind (<a href="https://doi.org/10.1038/s41586-023-06735-9" rel="external nofollow noopener" target="_blank">Merchant et al. 2023</a>) used active learning between graph networks and DFT to find 2.2 million crystals stable against earlier data, 381,000 of them on the updated convex hull. A 16.24-million-parameter NequIP model trained on those relaxations improved as a power law with data and ran zero-shot molecular dynamics. <a href="https://arxiv.org/abs/2401.00096" rel="external nofollow noopener" target="_blank">MACE-MP-0</a> (preprint), trained on the same MPtrj data, reproduced Pourbaix diagrams of CuO and Pt(111), the O/OH adsorption scaling relation (slope 0.6 against 0.64 for PBE+D3) and qualitative barriers for CO oxidation on Cu and CO₂-to-methanol on In₂O₃, though not to quantitative accuracy.</p> <p>These models inherit two weaknesses. First, they reproduce the errors of their PBE training data, with the Hubbard U and dispersion corrections that make energies inconsistent across compositions. Second, they are trained mostly on structures near equilibrium. <a href="https://doi.org/10.1038/s41524-024-01500-6" rel="external nofollow noopener" target="_blank">Deng et al. 2025</a> showed that M3GNet, CHGNet and MACE-MP-0 all <em>soften</em> the potential-energy surface. They underestimate surface energies, defect energies and phonon frequencies (softened maximum frequencies in over 90% of 229 materials), and their Mg-ion migration barriers have mean errors of 0.34 to 0.49 eV. Surfaces, adsorbates and transition states, which are exactly what catalysis needs, sit in the under-sampled region. Catalysis-specific data address the gap directly. <a href="https://doi.org/10.1021/acscatal.0c04525" rel="external nofollow noopener" target="_blank">OC20</a> holds 1,281,040 adsorbate–surface relaxations and about 265 million single-point calculations (RPBE, VASP), and <a href="https://doi.org/10.1021/acscatal.2c05426" rel="external nofollow noopener" target="_blank">OC22</a> (not read in full) adds oxide electrocatalysts. <a href="https://doi.org/10.1038/s41524-023-01121-5" rel="external nofollow noopener" target="_blank">AdsorbML</a> shows how to use such models safely. ML relaxes many candidate adsorption sites, and DFT single points on the best three recover the DFT global minimum within 0.1 eV in 87% of systems, about 2,300 times faster than the DFT baseline.</p> <h3 id="fine-tuning-for-catalysis">Fine-tuning for catalysis</h3> <p>Fine-tuning a universal model on a small, system-specific set has become the practical route to DFT accuracy. Deng et al. found that much of the softening disappears after a linear correction fitted to a single DFT label, and that full fine-tuning on ten structures cut force errors further. <a href="https://doi.org/10.1038/s41524-025-01727-x" rel="external nofollow noopener" target="_blank">Radova et al. 2025</a> froze the lower layers of MACE-MP and retrained the rest. For H₂ dissociation on copper, 20% of the data (664 structures) matched a model trained from scratch on all 3,376, and 10% already reproduced sticking probabilities. A 2026 preprint by <a href="https://arxiv.org/abs/2605.09394" rel="external nofollow noopener" target="_blank">Karimitari et al.</a> (preprint) fine-tuned a MACE foundation model on about 50,000 catalysis configurations. It reduced the mean error in reaction energies along a CO₂-reduction pathway from 1.011 to 0.141 eV, and fine-tuned models beat models trained from scratch on the same data. Fine-tuning is now routine. The open question is which data to label, and active learning, as in on-the-fly Bayesian force fields (<a href="https://doi.org/10.1038/s41524-020-0283-z" rel="external nofollow noopener" target="_blank">Vandermause et al. 2020</a>, not read in full), answers it by labelling only structures where the model is uncertain.</p> <h2 id="language-models-for-computational-catalysis">Language models for computational catalysis</h2> <p>Language models enter catalysis in two roles: as property predictors that read text, and as planners that call other tools. As predictors they work best when data are scarce. <a href="https://doi.org/10.1038/s42256-023-00788-1" rel="external nofollow noopener" target="_blank">Jablonka et al. 2024</a> fine-tuned GPT-3 on chemistry questions phrased in plain text. In the low-data regime it was at least as good as conventional models, matching a random-forest classifier of high-entropy-alloy phases with about 50 instead of 1,252 data points. Conventional models caught up as data grew. For adsorption energies, <a href="https://doi.org/10.1021/acscatal.3c04956" rel="external nofollow noopener" target="_blank">CatBERTa</a> predicts from a text description of the adsorbate, surface and binding site, with no coordinates. With 100,000 OC20 training points it reached an MAE of 0.75 eV, behind graph networks (0.57 eV for DimeNet++). Aligning its text embeddings with a graph network’s (<a href="https://doi.org/10.1038/s42256-024-00930-7" rel="external nofollow noopener" target="_blank">Ock et al. 2024</a>) lowered the error by 7.4–9.8%. Text-only models are therefore useful for fast first ranking and for reasoning about configurations. Graph-based potentials remain far more accurate for energetics.</p> <h2 id="agents-and-autonomous-laboratories">Agents and autonomous laboratories</h2> <p>The larger change is agents: a language model that plans a task, calls software and reads the results. <a href="https://doi.org/10.1038/s42256-024-00832-8" rel="external nofollow noopener" target="_blank">ChemCrow</a> gave GPT-4 18 chemistry tools and planned syntheses of an insect repellent and three thiourea organocatalysts, which a cloud laboratory then made. Expert chemists preferred its answers to GPT-4’s, while an LLM judge did not, so automated grading is not reliable for factual chemistry. <a href="https://doi.org/10.1038/s41586-023-06792-0" rel="external nofollow noopener" target="_blank">Coscientist</a> combined GPT-4 with web search, documentation search, code execution and liquid-handling robots. It planned and ran Pd-catalysed Suzuki and Sonogashira couplings, recovering from a wrong instrument command by reading the manual, and on two published reaction datasets it beat standard Bayesian optimisation on a normalised-advantage measure.</p> <p>For simulation, agents now drive the codes used in my own work. <a href="https://doi.org/10.1038/s42004-025-01776-9" rel="external nofollow noopener" target="_blank">ChemGraph</a> wraps ASE, xTB, MACE and DFT codes (ORCA, NWChem). On multi-step thermochemistry tasks of 9–12 tool calls, splitting the work among several agents raised a small model’s accuracy from 40–49% to 87%. Catalyst screening is the next step. <a href="https://arxiv.org/abs/2603.01311" rel="external nofollow noopener" target="_blank">Catalyst-Agent</a> (preprint) couples an LLM to the Materials Project, OQMD and a universal potential through AdsorbML. It met its design criteria for 33–41% of tested materials on oxygen and nitrogen reduction, against 13–17% for random choices, and DFT single points confirmed two of three highlighted candidates.</p> <p>Autonomous laboratories show both the promise and the need for careful checking. The A-Lab (<a href="https://doi.org/10.1038/s41586-023-06734-w" rel="external nofollow noopener" target="_blank">Szymanski et al. 2023</a>) ran for 17 days and, after a 2026 <a href="https://doi.org/10.1038/s41586-025-09992-y" rel="external nofollow noopener" target="_blank">author correction</a>, reports 36 of 57 targets made, with “novel” now defined as new to the prediction platform rather than new to science. <a href="https://doi.org/10.1103/PRXEnergy.3.011002" rel="external nofollow noopener" target="_blank">Leeman et al. 2024</a> (not read in full) had argued that automated Rietveld analysis and neglected compositional disorder undermined the original claims. Self-driving experimentation itself is well established, as in the mobile robotic chemist of <a href="https://doi.org/10.1038/s41586-020-2442-2" rel="external nofollow noopener" target="_blank">Burger et al. 2020</a> (not read in full). What remains unsettled is how much of the scientific judgement can be handed to software.</p> <h2 id="open-problems-i-want-to-work-on">Open problems I want to work on</h2> <p>Three gaps follow from this evidence. First, universal potentials are least reliable for surfaces, adsorbates and barriers, so every agentic screen needs a measure of when the potential is outside its training domain. I am building this with committees of MACE models and DFT re-checks in my <a href="https://github.com/montassar-ML/cp2k-rs-agentic-mace-active-learning" rel="external nofollow noopener" target="_blank">CP2K-rs active-learning workflow</a>. Second, porous catalysts such as ionic-liquid-loaded MOFs and single-atom sites on carbon nitride are poorly covered by existing datasets, and small fine-tuning sets chosen by active learning are the cheapest way to cover them. Third, an agent’s choice should carry an honest uncertainty. The conformal and chemistry-holdout methods I used for perovskite screening transfer directly to agent-proposed catalysts, so a ranked list can say which candidates deserve DFT and which deserve a laboratory.</p> </div> <p class="review-note">Papers marked "not read in full" are cited from their abstracts and records; preprints are not yet peer reviewed.</p> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Montassar T. Bouzidi. Built with <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Last updated: December 18, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "About",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "Research",
+          description: "Current work at Qatar University and earlier projects. Each card opens a short summary with its papers.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-code",
+          title: "Code",
+          description: "Open code, workflows and teaching material from my research. Everything here is on GitHub.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/code/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Peer-reviewed articles, manuscripts under review, and preprints. Click &quot;bib&quot; for a citation.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Experience, education and methods. Download the full CV as a PDF with the button on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-completed-my-msc-in-computational-chemistry-at-kfupm",
+          title: 'Completed my MSc in Computational Chemistry at KFUPM.',
+          description: "",
+          section: "News",},{id: "news-abstract-accepted-at-acs-spring-2026-atlanta-march-2026",
+          title: 'Abstract accepted at ACS Spring 2026, Atlanta, March 2026.',
+          description: "",
+          section: "News",},{id: "news-the-outcomes-paper-of-the-2025-llm-hackathon-for-materials-science-and-chemistry-is-on-arxiv-including-our-camel-rag-tool-for-catalyst-screening",
+          title: 'The outcomes paper of the 2025 LLM Hackathon for Materials Science and Chemistry...',
+          description: "",
+          section: "News",},{id: "news-joined-the-gas-processing-center-qatar-university-as-a-research-assistant-working-on-ionic-liquid-engineered-mofs-for-solar-hydrogen",
+          title: 'Joined the Gas Processing Center, Qatar University as a Research Assistant, working on...',
+          description: "",
+          section: "News",},{id: "news-our-study-of-single-atom-catalysts-on-ca12o12-nanocages-for-bifunctional-water-splitting-is-out-in-int-j-hydrogen-energy",
+          title: 'Our study of single-atom catalysts on Ca12O12 nanocages for bifunctional water splitting is...',
+          description: "",
+          section: "News",},{id: "projects-ionic-liquids-in-mof-photocatalysts",
+          title: 'Ionic liquids in MOF photocatalysts',
+          description: "How ionic liquids change a porous photocatalyst for solar hydrogen, screened with COSMO-RS and DFT.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_il_mofs/";
+            },},{id: "projects-single-atom-catalysts-on-carbon-nitride",
+          title: 'Single-atom catalysts on carbon nitride',
+          description: "Periodic DFT of metal atoms anchored on two-dimensional carbon nitride for the hydrogen evolution reaction.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_sac_cn/";
+            },},{id: "projects-nanocage-catalysts-for-water-splitting",
+          title: 'Nanocage catalysts for water splitting',
+          description: "Single-, dual- and hetero dual-atom metals on B₁₂N₁₂ and Ca₁₂O₁₂ nanocages, screened with DFT and machine learning.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_nanocages/";
+            },},{id: "projects-trustworthy-machine-learning-for-perovskite-oxides",
+          title: 'Trustworthy machine learning for perovskite oxides',
+          description: "Leakage-free models for 4,914 ABO₃ compositions, with conformal uncertainty and DFT re-checks.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_perovskites/";
+            },},{id: "projects-machine-learning-for-nanofiltration-membranes",
+          title: 'Machine learning for nanofiltration membranes',
+          description: "Predicting how graphene-oxide-modified polyamide membranes treat industrial wastewater.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_membranes/";
+            },},{id: "projects-language-model-tools-for-catalyst-screening",
+          title: 'Language-model tools for catalyst screening',
+          description: "CaMEL-RAG, a retrieval-augmented generation framework built at the 2025 LLM Hackathon for materials and chemistry.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_llm/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%62%6F%75%7A%69%64%69%6D%6F%6E%74%61%73%73%61%72%32@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Bouzidi_CV.pdf", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/montassar-t-bouzidi-60a101206", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/montassar-ML", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer src="/assets/al_email_protect/js/email-protect.js"></script> </body> </html>

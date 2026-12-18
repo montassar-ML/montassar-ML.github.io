@@ -1,0 +1,171 @@
+<!DOCTYPE html> <html lang="en"> <head> <meta http-equiv="Content-Type" content="text/html; charset=UTF-8"> <meta charset="utf-8"> <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no"> <meta http-equiv="X-UA-Compatible" content="IE=edge"> <title> Code | Montassar T. Bouzidi </title> <meta name="author" content="Montassar T. Bouzidi"> <meta name="description" content="Open code, workflows and teaching material from my research. Everything here is on GitHub."> <meta name="keywords" content="Montassar Bouzidi, Montassar T. Bouzidi, computational chemistry, density functional theory, DFT, machine learning, hydrogen evolution, single-atom catalysts, metal-organic frameworks, ionic liquids, COSMO-RS, Qatar University"> <meta property="og:site_name" content="Montassar T. Bouzidi"> <meta property="og:type" content="website"> <meta property="og:title" content="Montassar T. Bouzidi | Code"> <meta property="og:url" content="https://montassar-ml.github.io/code/"> <meta property="og:description" content="Open code, workflows and teaching material from my research. Everything here is on GitHub."> <meta property="og:image" content="https://montassar-ml.github.io/assets/img/og-card.png"> <meta property="og:locale" content="en"> <meta name="twitter:card" content="summary"> <meta name="twitter:title" content="Code"> <meta name="twitter:description" content="Open code, workflows and teaching material from my research. Everything here is on GitHub."> <meta name="twitter:image" content="https://montassar-ml.github.io/assets/img/og-card.png"> <script type="application/ld+json">
+    {
+        "author":
+        {
+            "@type": "Person",
+            "name": "Montassar T. Bouzidi"
+        },
+        "url": "https://montassar-ml.github.io/code/",
+        "@type": "WebSite",
+        "description": "Open code, workflows and teaching material from my research. Everything here is on GitHub.",
+        "headline": "Code",
+        
+        "sameAs": [null,"https://www.linkedin.com/in/montassar-t-bouzidi-60a101206","https://github.com/montassar-ML"],
+        
+        "name": "Montassar T. Bouzidi",
+        "@context": "https://schema.org"
+    }
+  </script> <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https:; style-src 'self' 'unsafe-inline' https:; img-src 'self' data: https:; font-src 'self' data: https:; media-src 'self' https:; frame-src 'self' https:; connect-src 'self' https:;"> <style>
+  :root {
+    --max-content-width: 1100px;
+  }
+</style> <link rel="stylesheet" href="/assets/css/tailwind.css?v=50c64c15cbb9fd1ce6056fdb8bcb4b62"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fortawesome/fontawesome-free@7.2.0/css/all.min.css" integrity="sha256-MVopmdyC2tYTiJ8wlktf0uh0v4NgT+vNdyVFepi7Q0c=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/academicons@1.9.5/css/academicons.min.css" integrity="sha256-SzrCOBJbGVFMahewkgjwnApaV2+av1DwMAA+/QGLyZw=" crossorigin="anonymous"> <link defer rel="stylesheet" href="https://cdn.jsdelivr.net/npm/scholar-icons@1.0.3/css/scholar-icons.css" integrity="sha256-VY3hHVj/hNX3fYG6wtbA6TcKJQl7+FthzGSyIB64klY=" crossorigin="anonymous"> <link defer rel="stylesheet" type="text/css" href="https://fonts.googleapis.com/css?family=Roboto:300,400,500,700|Roboto+Slab:100,300,400,500,700|Material+Icons&amp;display=swap"> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-github.css?v=591dab5a4e56573bf4ef7fd332894c99" media="" id="highlight_theme_light"> <link rel="shortcut icon" href="/assets/img/favicon.png?v=c019df61b11dec8ffdd296bfca17ca0a"> <link rel="apple-touch-icon" href="/assets/img/favicon.png?v=c019df61b11dec8ffdd296bfca17ca0a"> <link rel="stylesheet" href="/assets/css/main.css?v=3116ba77db9ee1581d05bb3e86fbf7f1"> <link rel="canonical" href="https://montassar-ml.github.io/code/"> <script src="/assets/js/theme.js?v=5286c3e4c334d0ecb8fc0c40ff4fa7ec"></script> <link defer rel="stylesheet" href="/assets/css/jekyll-pygments-themes-native.css?v=5847e5ed4a4568527aa6cfab446049ca" media="none" id="highlight_theme_dark"> <script>
+    initTheme();
+  </script> <link rel="stylesheet" href="/assets/al_email_protect/css/email-protect.css"> </head> <body class="fixed-top-nav sticky-bottom-footer"> <header> <nav id="navbar" class="navbar navbar-light navbar-expand-sm fixed-top" role="navigation"> <div class="container"> <a class="navbar-brand title font-weight-lighter" href="/"> Montassar T. Bouzidi </a> <button class="navbar-toggler collapsed navbar-toggler-main" type="button" data-nav-toggle="navbarNav" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation"> <span class="sr-only">Toggle navigation</span> <span class="icon-bar top-bar"></span> <span class="icon-bar middle-bar"></span> <span class="icon-bar bottom-bar"></span> </button> <div class="collapse navbar-collapse navbar-collapse-main" id="navbarNav"> <ul class="navbar-nav navbar-menu-list flex-nowrap"> <li class="nav-item "> <a class="nav-link" href="/">About </a> </li> <li class="nav-item "> <a class="nav-link" href="/research/">Research </a> </li> <li class="nav-item active"> <a class="nav-link" href="/code/">Code <span class="sr-only">(current)</span> </a> </li> <li class="nav-item "> <a class="nav-link" href="/publications/">Publications </a> </li> <li class="nav-item "> <a class="nav-link" href="/cv/">CV </a> </li> <li class="nav-item"> <button id="search-toggle" type="button" title="Search" aria-label="Open search"> <span class="nav-link">ctrl k <i class="fa-solid fa-magnifying-glass"></i></span> </button> </li> <li class="toggle-container"> <button id="light-toggle" type="button" title="Change theme" aria-label="Change color theme"> <i class="fa-half-sun-moon" id="light-toggle-system"></i> <i class="fa-solid fa-moon" id="light-toggle-dark"></i> <i class="fa-solid fa-sun" id="light-toggle-light"></i> </button> </li> </ul> </div> </div> </nav> <progress id="progress" value="0"> <div class="progress-container"> <span class="progress-bar"></span> </div> </progress> </header> <div class="container mt-5" role="main"> <div class="post"> <header class="post-header"> <h1 class="post-title">Code</h1> <p class="post-description">Open code, workflows and teaching material from my research. Everything here is on GitHub.</p> </header> <article> <div class="code-intro"> <p>I write the tools I need to run simulations at scale and to check what machine-learning models tell me. The repositories below are grouped by what they are for. Licensed programs (Gaussian, ORCA, AMS) are never redistributed; each repository explains what you need to install yourself.</p> </div> <h2 class="code-group">Research code</h2> <div class="code-grid"> <a class="code-card" href="https://github.com/montassar-ML/cp2k-rs-agentic-mace-active-learning" rel="external nofollow noopener" target="_blank"> <h3>CP2K-rs for agentic computational catalysis</h3> <p>Molecular and periodic DFT with CP2K-rs, driven from Python, combined with pretrained MACE potentials and model-disagreement active learning. Test systems: H<sub>2</sub> and H adsorption on Pt(111).</p> <span class="code-tags">Python · CP2K · MACE · active learning</span> </a> <a class="code-card" href="https://github.com/montassar-ML/COSMORS_IL_4617" rel="external nofollow noopener" target="_blank"> <h3>COSMO-RS screening of 4,617 ionic liquids</h3> <p>Activity and Henry coefficients of H<sub>2</sub> and H<sub>2</sub>O in 4,617 ionic liquids (81 cations × 57 anions), with Pareto ranking, PCA and clustering of the chemical space.</p> <span class="code-tags">COSMO-RS · Python · data analysis</span> </a> <a class="code-card" href="https://github.com/montassar-ML/Hybrid-Experimental-Machine-Learning-Framework-for-Optimizing-Graphene-Modified-Membranes" rel="external nofollow noopener" target="_blank"> <h3>Machine learning for graphene-modified membranes</h3> <p>Models, analysis scripts and an interactive predictor for ultrafiltration membranes treating industrial wastewater, trained on experimental data.</p> <span class="code-tags">Python · scikit-learn · membranes</span> </a> <a class="code-card" href="https://github.com/montassar-ML/HACKATHON-MateriaI-nformaticsls" rel="external nofollow noopener" target="_blank"> <h3>Formation energies of perovskite oxides</h3> <p>Composition-based descriptors with linear regression and XGBoost for perovskite formation energy; test MAE 0.117 eV/atom for XGBoost against 0.262 for the linear baseline.</p> <span class="code-tags">Python · XGBoost · materials informatics</span> </a> <a class="code-card" href="https://github.com/montassar-ML/CaMEL-RAG" rel="external nofollow noopener" target="_blank"> <h3>CaMEL-RAG</h3> <p>A retrieval-augmented generation framework (FAISS and Sentence-Transformers) built by our team at the 2025 LLM Hackathon for Applications in Materials Science and Chemistry.</p> <span class="code-tags">Python · LLM · RAG</span> </a> </div> <h2 class="code-group">Workflow tools</h2> <div class="code-grid"> <a class="code-card" href="https://github.com/montassar-ML/orca-workflow-automation" rel="external nofollow noopener" target="_blank"> <h3>ORCA workflow automation</h3> <p>Input generation, local and HPC execution, queue submission, job monitoring and data extraction for ORCA 6.</p> <span class="code-tags">Python · Bash · ORCA · HPC</span> </a> <a class="code-card" href="https://github.com/montassar-ML/gaussian-job-automation" rel="external nofollow noopener" target="_blank"> <h3>Gaussian 16 job automation</h3> <p>A command-line workflow that prepares inputs and scheduler scripts with consistent memory, cores, charge and multiplicity, then submits and tracks jobs.</p> <span class="code-tags">Python · Bash · Gaussian 16</span> </a> <a class="code-card" href="https://github.com/montassar-ML/gaussian-descriptor-toolkit" rel="external nofollow noopener" target="_blank"> <h3>Gaussian descriptor toolkit</h3> <p>Audits finished optimisations and frequency jobs (flags imaginary modes) and extracts energies, orbitals, dipoles and conceptual-DFT descriptors into one CSV.</p> <span class="code-tags">Python · Gaussian 16 · descriptors</span> </a> </div> <h2 class="code-group">Guides and courses</h2> <div class="code-grid"> <a class="code-card" href="https://github.com/montassar-ML/periodic-dft-catalysis-guide" rel="external nofollow noopener" target="_blank"> <h3>Periodic DFT for catalysis</h3> <p>A lecture-style guide from Bloch's theorem and plane waves to building slab models and computing adsorption energies.</p> <span class="code-tags">Guide · periodic DFT</span> </a> <a class="code-card" href="https://github.com/montassar-ML/cp2k-step-by-step" rel="external nofollow noopener" target="_blank"> <h3>CP2K step by step</h3> <p>Read the lesson, inspect the input, run a copy, check the evidence: from a small molecule to convergence studies and HPC runs.</p> <span class="code-tags">Tutorial · CP2K</span> </a> <a class="code-card" href="https://github.com/montassar-ML/molecular-simulation-theory-and-practice" rel="external nofollow noopener" target="_blank"> <h3>Molecular simulation: theory and practice</h3> <p>A graduate-level course connecting statistical mechanics, algorithms, computing resources and interpretation of simulations.</p> <span class="code-tags">Course · MD · Monte Carlo</span> </a> <a class="code-card" href="https://github.com/montassar-ML/dft-for-corrosion-tutorial" rel="external nofollow noopener" target="_blank"> <h3>DFT for corrosion science</h3> <p>Molecular and periodic DFT for corrosion, with a bounded Fe(110)/imidazole case study that states what DFT can and cannot establish.</p> <span class="code-tags">Tutorial · surfaces · adsorption</span> </a> <a class="code-card" href="https://github.com/montassar-ML/gaussian16-troubleshooting-guide" rel="external nofollow noopener" target="_blank"> <h3>Gaussian 16 troubleshooting guide</h3> <p>A searchable reference for failed Gaussian jobs: input syntax, charge and multiplicity, SCF convergence and optimisation failures.</p> <span class="code-tags">Reference · Gaussian 16</span> </a> </div> <p class="code-more">All repositories: <a href="https://github.com/montassar-ML?tab=repositories" rel="external nofollow noopener" target="_blank">github.com/montassar-ML</a></p> </article> </div> </div> <footer class="sticky-bottom mt-5" role="contentinfo"> <div class="container"> © Copyright 2026 Montassar T. Bouzidi. Built with <a href="https://jekyllrb.com/" target="_blank" rel="external nofollow noopener">Jekyll</a> and the <a href="https://github.com/alshedivat/al-folio" rel="external nofollow noopener" target="_blank">al-folio</a> theme. Last updated: December 18, 2026. </div> </footer> <script>
+  window.alFolio = {
+    compatBootstrap: false
+  };
+</script> <script src="/assets/js/nav-toggle.js?v=141bd79a73ebc0f0b6ea58e440ae79fc"></script> <script defer src="https://cdn.jsdelivr.net/npm/masonry-layout@4.2.2/dist/masonry.pkgd.min.js" integrity="sha256-Nn1q/fx0H7SNLZMQ5Hw5JLaTRZp0yILA/FRexe19VdI=" crossorigin="anonymous"></script> <script defer src="https://cdn.jsdelivr.net/npm/imagesloaded@5.0.0/imagesloaded.pkgd.min.js" integrity="sha256-htrLFfZJ6v5udOG+3kNLINIKh2gvoKqwEhHYfTTMICc=" crossorigin="anonymous"></script> <script defer src="/assets/js/masonry.js?v=e49affc7bd2646f6acdad1dbe02c2359" type="text/javascript"></script> <script defer type="text/javascript" id="MathJax-script" src="https://cdn.jsdelivr.net/npm/mathjax@3.2.2/es5/tex-mml-chtml.js" integrity="sha256-MASABpB4tYktI2Oitl4t+78w/lyA+D7b/s9GEP0JOGI=" crossorigin="anonymous"></script> <script src="/assets/al_math/js/mathjax-setup.js"></script> <script src="/assets/js/tooltips-setup.js?v=fe487e99db6c43751e6e7bdb2d6a0611"></script> <script src="/assets/js/no_defer.js?v=53b1b1a645525975c963ce8bf8bfefcf"></script> <script defer src="/assets/js/common.js?v=87baac90f765f2f3362dcf6aaf312a8a"></script> <script defer src="/assets/js/copy_code.js?v=c8a01c11a92744d44b093fc3bda915df" type="text/javascript"></script> <script defer src="/assets/js/jupyter_new_tab.js?v=896d254890d9b47f0281f63bfccf0dee"></script> <script defer src="https://cdn.jsdelivr.net/npm/medium-zoom@1.1.0/dist/medium-zoom.min.js" integrity="sha256-ZgMyDAIYDYGxbcpJcfUnYwNevG/xi9OHKaR/8GK+jWc=" crossorigin="anonymous"></script> <script defer src="/assets/al_img_tools/js/zoom.js"></script> <script defer src="/assets/js/progress-bar.js?v=499464c5c63ced6cf7ad62509f1e2610" type="text/javascript"></script> <script src="https://cdn.jsdelivr.net/npm/vanilla-back-to-top@7.2.1/dist/vanilla-back-to-top.min.js" integrity="sha256-uMJJ3EoTyfRBoTbR+lrfu1uRQ87RZG8AR3cVNuQVeFg=" crossorigin="anonymous"></script> <script>
+    addBackToTop();
+  </script> <script type="module" src="/assets/al_search/js/search/ninja-keys.min.js"></script> <ninja-keys hidebreadcrumbs noautoloadmdicons placeholder="Type to start searching"></ninja-keys> <script src="/assets/al_search/js/search-setup.js"></script> <script>
+// get the ninja-keys element
+const ninja = document.querySelector('ninja-keys');
+
+// add the home and posts menu items
+ninja.data = [{
+    id: "nav-about",
+    title: "About",
+    section: "Navigation",
+    handler: () => {
+      window.location.href = "/";
+    },
+  },{id: "nav-research",
+          title: "Research",
+          description: "Current work at Qatar University and earlier projects. Each card opens a short summary with its papers.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/research/";
+          },
+        },{id: "nav-code",
+          title: "Code",
+          description: "Open code, workflows and teaching material from my research. Everything here is on GitHub.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/code/";
+          },
+        },{id: "nav-publications",
+          title: "Publications",
+          description: "Peer-reviewed articles, manuscripts under review, and preprints. Click &quot;bib&quot; for a citation.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/publications/";
+          },
+        },{id: "nav-cv",
+          title: "CV",
+          description: "Experience, education and methods. Download the full CV as a PDF with the button on the right.",
+          section: "Navigation",
+          handler: () => {
+            window.location.href = "/cv/";
+          },
+        },{id: "news-completed-my-msc-in-computational-chemistry-at-kfupm",
+          title: 'Completed my MSc in Computational Chemistry at KFUPM.',
+          description: "",
+          section: "News",},{id: "news-abstract-accepted-at-acs-spring-2026-atlanta-march-2026",
+          title: 'Abstract accepted at ACS Spring 2026, Atlanta, March 2026.',
+          description: "",
+          section: "News",},{id: "news-the-outcomes-paper-of-the-2025-llm-hackathon-for-materials-science-and-chemistry-is-on-arxiv-including-our-camel-rag-tool-for-catalyst-screening",
+          title: 'The outcomes paper of the 2025 LLM Hackathon for Materials Science and Chemistry...',
+          description: "",
+          section: "News",},{id: "news-joined-the-gas-processing-center-qatar-university-as-a-research-assistant-working-on-ionic-liquid-engineered-mofs-for-solar-hydrogen",
+          title: 'Joined the Gas Processing Center, Qatar University as a Research Assistant, working on...',
+          description: "",
+          section: "News",},{id: "news-our-study-of-single-atom-catalysts-on-ca12o12-nanocages-for-bifunctional-water-splitting-is-out-in-int-j-hydrogen-energy",
+          title: 'Our study of single-atom catalysts on Ca12O12 nanocages for bifunctional water splitting is...',
+          description: "",
+          section: "News",},{id: "projects-ionic-liquids-in-mof-photocatalysts",
+          title: 'Ionic liquids in MOF photocatalysts',
+          description: "How ionic liquids change a porous photocatalyst for solar hydrogen, screened with COSMO-RS and DFT.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/1_il_mofs/";
+            },},{id: "projects-single-atom-catalysts-on-carbon-nitride",
+          title: 'Single-atom catalysts on carbon nitride',
+          description: "Periodic DFT of metal atoms anchored on two-dimensional carbon nitride for the hydrogen evolution reaction.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/2_sac_cn/";
+            },},{id: "projects-nanocage-catalysts-for-water-splitting",
+          title: 'Nanocage catalysts for water splitting',
+          description: "Single-, dual- and hetero dual-atom metals on B₁₂N₁₂ and Ca₁₂O₁₂ nanocages, screened with DFT and machine learning.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/3_nanocages/";
+            },},{id: "projects-trustworthy-machine-learning-for-perovskite-oxides",
+          title: 'Trustworthy machine learning for perovskite oxides',
+          description: "Leakage-free models for 4,914 ABO₃ compositions, with conformal uncertainty and DFT re-checks.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/4_perovskites/";
+            },},{id: "projects-machine-learning-for-nanofiltration-membranes",
+          title: 'Machine learning for nanofiltration membranes',
+          description: "Predicting how graphene-oxide-modified polyamide membranes treat industrial wastewater.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/5_membranes/";
+            },},{id: "projects-language-model-tools-for-catalyst-screening",
+          title: 'Language-model tools for catalyst screening',
+          description: "CaMEL-RAG, a retrieval-augmented generation framework built at the 2025 LLM Hackathon for materials and chemistry.",
+          section: "Projects",handler: () => {
+              window.location.href = "/projects/6_llm/";
+            },},{
+        id: 'social-email',
+        title: 'email',
+        section: 'Socials',
+        handler: () => {
+          window.open("mailto:%62%6F%75%7A%69%64%69%6D%6F%6E%74%61%73%73%61%72%32@%67%6D%61%69%6C.%63%6F%6D", "_blank");
+        },
+      },{
+        id: 'social-cv',
+        title: 'CV',
+        section: 'Socials',
+        handler: () => {
+          window.open("/assets/pdf/Bouzidi_CV.pdf", "_blank");
+        },
+      },{
+        id: 'social-linkedin',
+        title: 'LinkedIn',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://www.linkedin.com/in/montassar-t-bouzidi-60a101206", "_blank");
+        },
+      },{
+        id: 'social-github',
+        title: 'GitHub',
+        section: 'Socials',
+        handler: () => {
+          window.open("https://github.com/montassar-ML", "_blank");
+        },
+      },{
+      id: 'light-theme',
+      title: 'Change theme to light',
+      description: 'Change the theme of the site to Light',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("light");
+      },
+    },
+    {
+      id: 'dark-theme',
+      title: 'Change theme to dark',
+      description: 'Change the theme of the site to Dark',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("dark");
+      },
+    },
+    {
+      id: 'system-theme',
+      title: 'Use system default theme',
+      description: 'Change the theme of the site to System Default',
+      section: 'Theme',
+      handler: () => {
+        setThemeSetting("system");
+      },
+    },];
+
+</script> <script src="/assets/al_search/js/shortcut-key.js"></script> <script defer src="/assets/al_email_protect/js/email-protect.js"></script> </body> </html>
