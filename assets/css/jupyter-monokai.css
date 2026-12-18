@@ -30,6 +30,11 @@ a:focus {
   -webkit-font-smoothing: antialiased !important;
 }
 
+span#last-modified.btn.btn-xs.btn-default.sort-action:hover .fa,
+span#sort-name.btn.btn-xs.btn-default.sort-action:hover .fa {
+  color: #a6e22e;
+}
+
 
 #logout {
   font-family: "Proxima Nova", sans-serif;
@@ -141,6 +146,37 @@ div#notebook {
   margin: 0;
 }
 
+
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn,
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn:hover,
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn:focus {
+  color: #f8f8f0 !important;
+  background-color: transparent !important;
+  border-color: transparent !important;
+  padding-bottom: 0px !important;
+  margin-bottom: 0px !important;
+  font-size: 9pt !important;
+  z-index: 0;
+}
+
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn {
+  font-size: 9pt !important;
+  z-index: 0;
+}
+
+.navbar-btn.btn-xs:hover {
+  border: none !important;
+  background: transparent !important;
+  background-color: transparent !important;
+  color: #f8f8f0 !important;
+}
+
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn {
+  font-size: 9pt !important;
+  z-index: 0;
+  margin-top: -5px !important;
+}
+
 @-webkit-keyframes pulsate {
   0% {
     -webkit-transform: scale(1, 1);
@@ -166,6 +202,15 @@ div#notebook {
     -webkit-transform: scale(1, 1);
     opacity: 0.8;
   }
+}
+
+
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn,
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn:hover,
+div#notification_notebook.notification_widget.btn.btn-xs.navbar-btn:focus {
+  color: #f8f8f0;
+  background-color: #1e1e1e;
+  border-color: #1e1e1e;
 }
 
 .dropdown-menu {
@@ -224,7 +269,8 @@ div#notebook {
   white-space: nowrap;
 }
 
-.btn {
+.btn,
+.btn-default {
   font-family: sans-serif;
   color: #f8f8f0;
   background: #2f2f2f;
@@ -239,7 +285,9 @@ div#notebook {
 
 .btn:hover,
 .btn:active:hover,
-.btn.active:hover {
+.btn.active:hover,
+.btn-default:hover,
+.open > .dropdown-toggle.btn-default:hover {
   color: #a6e22e;
   border: 2px solid #2a2a2a;
   background-color: #2a2a2a;
@@ -254,7 +302,21 @@ div#notebook {
 .btn:active:focus,
 .btn.active:focus,
 .btn:active.focus,
-.btn.active.focus {
+.btn.active.focus,
+.btn-default:focus,
+.btn-default.focus,
+.btn-default:active,
+.btn-default.active,
+.btn-default:active:hover,
+.btn-default.active:hover,
+.btn-default:active:focus,
+.btn-default.active:focus,
+.btn-default:active.focus,
+.btn-default.active.focus,
+.open > .dropdown-toggle.btn-default:hover,
+.open > .dropdown-toggle.btn-default:focus,
+.open > .dropdown-toggle.btn-default.hover,
+.open > .dropdown-toggle.btn-default.focus {
   color: #a6e22e;
   border: 2px solid #2a2a2a;
   background-color: #2a2a2a !important;
@@ -262,6 +324,18 @@ div#notebook {
   background-image: none;
   box-shadow: none !important;
   border-radius: 3px;
+}
+
+.btn-default:active:hover,
+.btn-default.active:hover,
+.btn-default:active:focus,
+.btn-default.active:focus,
+.btn-default:active.focus,
+.btn-default.active.focus {
+  color: #a6e22e !important;
+  background-color: #2f2f2f;
+  border-color: #546745 !important;
+  transition: 2000ms ease;
 }
 
 .btn:focus,
@@ -282,11 +356,111 @@ div#notebook {
 }
 
 
-.btn-sm {
+.item_buttons > .btn-group {
+  font-size: 13pt;
+  background: transparent;
+  background-color: transparent;
+  border: 0px solid #2f2f2f;
+  border-bottom: 2px solid transparent;
+  margin-left: 5px;
+  padding-top: 4px !important;
+}
+
+
+.item_buttons > .btn-group:hover,
+.item_buttons > .btn-group.active {
+  margin-left: 5px;
+  background: #2a2a2a;
+  padding-top: 4px !important;
+  background-color: transparent;
+  border: 0px solid transparent;
+  border-bottom: 2px solid #a6e22e;
+  border-radius: 0px;
+  transition: none;
+}
+
+.btn-group > .btn:first-child {
+  margin-left: 3px;
+}
+
+.btn-group > .btn-mini,
+.btn-sm,
+.btn-group-sm > .btn,
+.btn-xs,
+.btn-group-xs > .btn,
+.alternate_upload .btn-upload,
+.btn-group,
+.btn-group-vertical {
   font-size: inherit;
   font-weight: normal;
   height: inherit;
   line-height: inherit;
+}
+
+.btn-xs,
+.btn-group-xs > .btn {
+  font-size: initial !important;
+  background-image: none;
+  font-weight: normal;
+  text-shadow: none;
+  display: inline-table;
+  padding: 2px 5px;
+  line-height: 1.45;
+}
+
+.btn-group > .btn:first-child {
+  margin-left: 3px;
+}
+
+
+div.alternate_upload .btn-upload,
+.alternate_upload .btn-upload,
+.alternate_upload .btn-upload:focus,
+.alternate_upload .btn-upload:active:focus,
+.alternate_upload .btn-upload.active:focus,
+.alternate_upload .btn-upload.focus,
+.alternate_upload .btn-upload:active.focus,
+.alternate_upload .btn-upload.active.focus {
+  background: transparent !important;
+  background-color: transparent !important;
+  border: none !important;
+}
+
+.alternate_upload .btn-upload {
+  display: inline-table;
+  background: transparent;
+  border: none;
+}
+
+.btn-group .btn + .btn,
+.btn-group .btn + .btn-group,
+.btn-group .btn-group + .btn,
+.btn-group .btn-group + .btn-group {
+  margin-left: -2px;
+}
+
+.btn-group > .btn:first-child:not(:last-child):not(.dropdown-toggle) {
+  border-bottom-right-radius: 0;
+  border-top-right-radius: 0;
+  z-index: 2;
+}
+
+span#last-modified.btn.btn-xs.btn-default.sort-action,
+span#sort-name.btn.btn-xs.btn-default.sort-action,
+span#file-size.btn.btn-xs.btn-default.sort-action {
+  font-family: sans-serif;
+  font-size: 16px;
+  background-color: transparent;
+  background: transparent;
+  border: none;
+  color: #f8f8f0;
+  padding-bottom: 0px;
+  margin-bottom: 0px;
+  vertical-align: sub;
+}
+
+span#last-modified.btn.btn-xs.btn-default.sort-action {
+  margin-left: 19px;
 }
 
 button.close {
@@ -307,6 +481,75 @@ button.close {
   color: #f92672;
   opacity: 1;
   font-weight: normal;
+}
+
+
+.btn-default.disabled,
+.btn-default[disabled],
+.btn-default.disabled:hover,
+.btn-default[disabled]:hover,
+fieldset[disabled] .btn-default:hover,
+.btn-default.disabled:focus,
+.btn-default[disabled]:focus,
+fieldset[disabled] .btn-default:focus,
+.btn-default.disabled.focus,
+.btn-default[disabled].focus,
+fieldset[disabled] .btn-default.focus {
+  color: #888888;
+  background: #2c2c2c;
+  background-color: #2c2c2c;
+  border-color: #2c2c2c;
+  transition: 200ms ease;
+}
+
+a.btn.btn-default.input-group-addon:hover {
+  background: transparent !important;
+  background-color: transparent !important;
+}
+
+.btn-group > .btn + .dropdown-toggle {
+  padding-left: 8px;
+  padding-right: 8px;
+  height: 100%;
+}
+
+.btn-group > .btn + .dropdown-toggle:hover {
+  background: #2a2a2a !important;
+}
+
+
+.input-group-btn:first-child > .btn-group {
+  background: #2f2f2f;
+  background-color: #2f2f2f;
+  border: none;
+  margin-left: 2px;
+  margin-right: -1px;
+  font-size: inherit;
+}
+
+
+.input-group-btn:first-child > .btn-group:hover {
+  background: #2a2a2a;
+  background-color: #2a2a2a;
+  border: none;
+  font-size: inherit;
+  transition: 200ms ease;
+}
+
+div.modal .btn-group > .btn:first-child {
+  background: #2f2f2f;
+  background-color: #2f2f2f;
+  border: 1px solid #2c2c2c;
+  margin-top: 0px !important;
+  margin-left: 0px;
+  margin-bottom: 2px;
+}
+
+div.modal .btn-group > .btn:first-child:hover {
+  background: #2a2a2a;
+  background-color: #2a2a2a;
+  border: 1px solid #2a2a2a;
+  transition: 200ms ease;
 }
 
 div.modal > button,
@@ -483,6 +726,18 @@ div.cell.selected:before {
   height: 100%;
 }
 
+div.btn.btn-default.output_collapsed {
+  background: #222222;
+  background-color: #222222;
+  border-color: #222222;
+}
+
+div.btn.btn-default.output_collapsed:hover {
+  background: #1d1d1d;
+  background-color: #1d1d1d;
+  border-color: #1d1d1d;
+}
+
 pre,
 code,
 kbd {
@@ -534,6 +789,15 @@ hr {
   background-color: rgba(93, 92, 82, 0.25);
 }
 
+div.widget_item.btn-group > button.btn.btn-default.widget-combo-btn,
+div.widget_item.btn-group > button.btn.btn-default.widget-combo-btn:hover {
+  background: #2c2c2c;
+  background-color: #2c2c2c;
+  border: 2px solid #2c2c2c !important;
+  font-size: inherit;
+  z-index: 0;
+}
+
 .progress {
   overflow: hidden;
   height: 22px;
@@ -551,6 +815,54 @@ mark,
   background-color: #282828;
   color: #f8f8f0;
   padding: 0.15em;
+}
+
+
+.btn-default.disabled,
+.btn-default[disabled] {
+  background: #2c2c2c;
+  background-color: #2c2c2c;
+  color: #f3f3e6;
+}
+
+
+.input-group-btn:last-child > .btn-group > .btn {
+  background: #2f2f2f;
+  background-color: #2f2f2f;
+  border-color: #2f2f2f;
+  border: 2px solid #2f2f2f;
+}
+
+
+.input-group-btn:last-child > .btn-group > .btn:hover {
+  background: #2a2a2a;
+  background-color: #2a2a2a;
+  border-color: #2a2a2a;
+  border: 2px solid #2a2a2a;
+}
+
+#notebook-container
+  > div.cell.code_cell.rendered.selected
+  > div.widget-area
+  > div.widget-subarea
+  > div
+  > div.widget_item.btn-group
+  > button.btn.btn-default.dropdown-toggle.widget-combo-carrot-btn {
+  background: #2f2f2f;
+  background-color: #2f2f2f;
+  border-color: #2f2f2f;
+}
+
+#notebook-container
+  > div.cell.code_cell.rendered.selected
+  > div.widget-area
+  > div.widget-subarea
+  > div
+  > div.widget_item.btn-group
+  > button.btn.btn-default.dropdown-toggle.widget-combo-carrot-btn:hover {
+  background: #2a2a2a;
+  background-color: #2a2a2a;
+  border-color: #2a2a2a;
 }
 
 #toc a,
