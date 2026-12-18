@@ -3,7 +3,9 @@ module.exports = {
   css: ["_site/assets/css/*.css"],
   output: "_site/assets/css/",
   skippedContentGlobs: ["_site/assets/**/*.html"],
-  safelist: [
+  safelist: {
+    greedy: [/^is-/, /^hero/, /^orbit/, /^reveal/, /^stat/, /^theme/, /^hl/, /^tl-/, /^btn-/, /^band/, /^section/, /^contact/, /^more-link/, /^timeline/, /^highlights/, /^about-body/],
+    standard: [
     "collapse",
     "collapsing",
     "show",
@@ -24,4 +26,5 @@ module.exports = {
     "medium-zoom-overlay",
     "medium-zoom-image--opened",
   ],
+  },
 };

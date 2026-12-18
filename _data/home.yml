@@ -1,0 +1,42 @@
+# Content for the animated home page (_layouts/home.liquid)
+
+stats:
+  - value: 3
+    label: peer-reviewed articles
+  - value: 3
+    label: manuscripts under review
+  - value: 4914
+    label: perovskites screened with ML
+  - value: 4
+    label: international conferences
+
+themes:
+  - icon: atom
+    title: Atoms
+    text: Single- and dual-atom catalysts for the hydrogen evolution reaction, studied with density functional theory.
+  - icon: frame
+    title: Frameworks
+    text: Ionic liquids inside metal–organic frameworks for solar hydrogen, screened with COSMO-RS and first-principles methods.
+  - icon: data
+    title: Data
+    text: Machine learning that knows when to be trusted, with chemistry-holdout tests, conformal uncertainty and DFT re-checks.
+
+timeline:
+  - when: 2026 – now
+    title: Research Assistant, Computational Chemistry and AI
+    where: Gas Processing Center, Qatar University · Doha
+    text: Ionic-liquid-engineered MOFs for solar hydrogen, with Sultan Qaboos University; single-atom catalysts on carbon nitride.
+  - when: 2026
+    title: Research Assistant, Computational Catalysis
+    where: Advanced Materials Laboratory, KFUPM · Saudi Arabia
+    text: Screening of BC₃-supported dual-atom catalysts, validated experimentally.
+  - when: 2024 – 2025
+    title: MSc in Computational Chemistry
+    where: King Fahd University of Petroleum & Minerals · Saudi Arabia
+    text: Trustworthy ML for perovskite oxides; DFT of nanocage catalysts; ML for membranes. Laboratory instructor, CHEM 101.
+  - when: 2022 – 2023
+    title: Data Analyst
+    where: CHO Group · Sfax, Tunisia
+  - when: 2019 – 2022
+    title: BSc in Chemistry
+    where: University of Sfax · Tunisia
