@@ -1,0 +1,84 @@
+cv:
+  name: Montassar T. Bouzidi
+  label: Computational chemist
+  email: bouzidimontassar2@gmail.com
+  location: Doha, Qatar
+  image: ""
+  summary: Computational chemist working on catalysts and porous materials for hydrogen energy, combining density functional theory, molecular simulation and machine learning with calibrated uncertainty.
+
+  social_networks:
+    - network: GitHub
+      username: montassar-ML
+    - network: LinkedIn
+      username: montassar-t-bouzidi-60a101206
+
+  sections:
+    Experience:
+      - company: Gas Processing Center, Qatar University
+        position: Research Assistant, Computational Chemistry and AI
+        location: Doha, Qatar
+        start_date: 2026-06
+        end_date: present
+        highlights:
+          - "Qatar University and Sultan Qaboos University project on AI-assisted design of ionic-liquid-engineered MOFs and MOF-derived photocatalysts for solar hydrogen: COSMO-RS screening, quantum-chemical calculations and atomistic simulation."
+          - Periodic DFT study of single-atom catalysts on two-dimensional carbon nitride for the hydrogen evolution reaction (ongoing).
+          - Linux/HPC workflows for parallel calculations, automated data extraction and computational screening.
+          - Hands-on training in computational methods for students on these projects.
+
+      - company: Advanced Materials Laboratory, KFUPM
+        position: Research Assistant, Computational Catalysis
+        location: Dhahran, Saudi Arabia
+        start_date: 2026-01
+        end_date: 2026-05
+        highlights:
+          - Computational screening of BC₃-supported dual-atom catalysts for the hydrogen evolution reaction, alongside experimental validation.
+
+      - company: King Fahd University of Petroleum & Minerals (KFUPM)
+        position: Graduate researcher and Laboratory Instructor (CHEM 101)
+        location: Dhahran, Saudi Arabia
+        start_date: 2024-01
+        end_date: 2025-12
+        highlights:
+          - Leakage-free machine learning of 4,914 ABO₃ perovskite compositions with conformal uncertainty and DFT re-checks.
+          - DFT and machine-learning screening of single-, dual- and hetero dual-atom catalysts on B₁₂N₁₂ and Ca₁₂O₁₂ nanocages.
+          - Machine-learning model of nanofiltration by graphene-oxide-modified polyamide membranes.
+          - Taught undergraduate general chemistry laboratory sessions.
+
+      - company: CHO Group
+        position: Data Analyst
+        location: Sfax, Tunisia
+        start_date: 2022-06
+        end_date: 2023-12
+
+    Education:
+      - institution: King Fahd University of Petroleum & Minerals (KFUPM)
+        location: Dhahran, Saudi Arabia
+        area: Computational Chemistry
+        studyType: MSc
+        start_date: 2024
+        end_date: 2025-12
+
+      - institution: University of Sfax
+        location: Sfax, Tunisia
+        area: Chemistry
+        studyType: BSc
+        start_date: 2019
+        end_date: 2022-05
+
+    Skills:
+      - name: Electronic structure
+        icon: fa-solid fa-atom
+        keywords: "Periodic DFT (VASP, CP2K, AMS BAND); molecular DFT (Gaussian 16, ORCA, AMS ADF); COSMO-RS"
+      - name: Molecular simulation
+        icon: fa-solid fa-cubes
+        keywords: "Classical MD and grand canonical Monte Carlo (LAMMPS, iRASPA); pretrained MACE and UMA interatomic potentials"
+      - name: Machine learning
+        icon: fa-solid fa-chart-line
+        keywords: "Composition-based property prediction, chemistry-holdout validation, applicability domains, conformal prediction, symbolic regression (feyn, PySR), retrieval-augmented LLM tools"
+      - name: Scientific computing
+        icon: fa-solid fa-terminal
+        keywords: "Python, Linux, Bash, HPC job management, parallel and GPU calculations, automated screening workflows, Git"
+
+      - name: Languages
+        icon: fa-solid fa-language
+        keywords: "Arabic, English, French"

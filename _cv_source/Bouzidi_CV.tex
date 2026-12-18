@@ -1,0 +1,96 @@
+\documentclass[11pt,a4paper]{article}
+% General CV for the personal website
+\usepackage[margin=1.7cm,top=1.25cm,bottom=1.25cm]{geometry}
+\usepackage[T1]{fontenc}
+\usepackage{mathptmx}
+\usepackage{enumitem,fancyhdr}
+\usepackage[hidelinks]{hyperref}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{2pt}
+\setlist[itemize]{leftmargin=1.1em,itemsep=1pt,topsep=1pt,parsep=0pt}
+\setlist[enumerate]{label={[\arabic*]},leftmargin=2.1em,itemsep=1pt,topsep=1pt,parsep=0pt}
+\pagestyle{fancy}\fancyhf{}\renewcommand{\headrulewidth}{0pt}
+\fancyfoot[R]{\small Montassar T. Bouzidi \enspace|\enspace \thepage}
+\newcommand{\sect}[1]{\par\vspace{4pt}{\large\bfseries #1}\par\vspace{1pt}\hrule\vspace{3pt}}
+\newcommand{\role}[2]{\par\noindent\textbf{#1}\hfill #2\par}
+\newcommand{\doi}[1]{\href{https://doi.org/#1}{doi:#1}}
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries Montassar T. Bouzidi}\\[3pt]
+{\large Computational chemist designing catalysts and porous materials for clean hydrogen}\\[3pt]
+Gas Processing Center, Qatar University, Doha, Qatar\\
+\href{mailto:bouzidimontassar2@gmail.com}{bouzidimontassar2@gmail.com} \enspace|\enspace
+\href{https://www.linkedin.com/in/montassar-t-bouzidi-60a101206/}{LinkedIn} \enspace|\enspace GitHub: \href{https://github.com/montassar-ML}{montassar-ML}
+\end{center}
+
+\sect{Research Profile}
+I am a computational chemist who works between simulation and data. With density functional theory I have studied electrocatalytic sites for the hydrogen and oxygen evolution reactions, and with COSMO-RS, quantum-chemical calculations and atomistic simulation I study how ionic liquids interact with a porous host and change its properties. In machine learning I have concentrated on when a prediction can be trusted: chemistry-holdout tests, applicability domains, conformal prediction intervals and DFT re-checks of top-ranked candidates. I have also modelled the performance of graphene-oxide-modified polyamide membranes for water treatment.
+
+\sect{Education}
+\role{MSc in Computational Chemistry}{2024 -- December 2025}
+King Fahd University of Petroleum \& Minerals (KFUPM), Saudi Arabia
+
+\role{BSc in Chemistry}{2019 -- May 2022}
+University of Sfax, Tunisia
+
+\sect{Research and Professional Experience}
+\role{Research Assistant, Computational Chemistry and AI}{June 2026 -- present}
+Gas Processing Center, Qatar University, Doha, Qatar
+\begin{itemize}
+\item Within a Qatar University--Sultan Qaboos University project on AI-assisted design of ionic-liquid-engineered MOFs and MOF-derived photocatalysts for solar hydrogen production: combine COSMO-RS thermodynamic screening of ionic liquids, quantum-chemical calculations and atomistic simulations to study how ionic liquids interact with the porous host and alter its properties [4].
+\item Periodic DFT study of single-atom catalysts supported on two-dimensional carbon nitride for the hydrogen evolution reaction (ongoing).
+\item Build Linux/HPC workflows for parallel calculations, automated data extraction and computational screening, so that screening studies can be rerun and extended.
+\item Provide hands-on training in computational methods to students working on these projects.
+\end{itemize}
+\role{Research Assistant, Computational Catalysis}{January 2026 -- May 2026}
+Advanced Materials Laboratory, KFUPM, Saudi Arabia
+\begin{itemize}
+\item Contributed to computational screening of BC$_3$-supported dual-atom catalysts for the hydrogen evolution reaction, in a project that included experimental validation of the computational predictions.
+\end{itemize}
+\role{Graduate research, MSc in Computational Chemistry}{2024 -- December 2025}
+KFUPM, Saudi Arabia
+\begin{itemize}
+\item Composition-based models for formation energy, electronic gap and oxygen-vacancy formation energy of 4,914 ABO$_3$ perovskite compositions. Tested them with chemistry-holdout splits, applicability-domain analysis and conformal prediction intervals, then recalculated 12 prioritised candidates with VASP to check the ranking [6].
+\item Machine-learning model of nanofiltration performance for graphene-oxide-modified polyamide membranes [3].
+\item DFT study of single- and dual-atom first-row transition metals on B$_{12}$N$_{12}$ nanocages, comparing how the metal and the single- versus dual-atom configuration affect hydrogen adsorption [1]; extended to hetero dual-atom combinations, screened with DFT and machine learning [5].
+\item Co-author of a DFT study of transition-metal single atoms anchored on Ca$_{12}$O$_{12}$ nanocages as bifunctional catalysts for the hydrogen and oxygen evolution reactions [2].
+\end{itemize}
+\role{Data Analyst, CHO Group, Sfax, Tunisia}{June 2022 -- December 2023}
+
+\sect{Laboratory and Teaching Experience}
+\role{Laboratory Instructor, CHEM 101, KFUPM, Saudi Arabia}{January 2024 -- December 2025}
+Taught undergraduate laboratory sessions. \textbf{Computational training}, Gas Processing Center, Qatar University (June 2026 -- present): informal mentoring of students running calculations on Linux/HPC.
+
+
+\sect{Publications}
+\begingroup\raggedright
+\textbf{Peer-reviewed journal articles}
+\begin{enumerate}
+\item \textbf{Bouzidi, M. T.}; Kosar, N.; Alkhater, M. F.; Alsunni, Y. A.; Al-Saadi, A. A. Single- and dual-atom first-row transition-metal decorated B$_{12}$N$_{12}$ nanocages for hydrogen evolution: A density functional theory study. \textit{Int. J. Hydrogen Energy} \textbf{2026}, 258, 156550. \doi{10.1016/j.ijhydene.2026.156550}
+\item BenSlimene, M. M.; \textbf{Bouzidi, M. T.}; Saleh, T. A. Rational design of transition-metal single-atom nanocatalysts anchored on Ca$_{12}$O$_{12}$ nanocages for bifunctional water-splitting reactions. \textit{Int. J. Hydrogen Energy} \textbf{2026}, 280, 157767. \doi{10.1016/j.ijhydene.2026.157767}
+\item \textbf{Bouzidi, M. T.}; BenSlimene, M. M.; Saleh, T. A. Sustainable nanofiltration of industrial wastewater using waste-derived-graphene oxide-modified polyamide membranes: machine learning toward a smart portable water treatment unit. \textit{RSC Adv.} \textbf{2026}. \doi{10.1039/D6RA05062J}
+\end{enumerate}
+\textbf{Manuscripts under review or submitted (not yet peer-reviewed)}
+\begin{enumerate}[resume]
+\item \textbf{Bouzidi, M. T.}; Hussein, I. A. Computational design of ionic liquid-modified MIL-68(In) toward solar-driven hydrogen evolution: An integrated COSMO-RS and first-principles study. \textit{Int. J. Hydrogen Energy}, under review.
+\item \textbf{Bouzidi, M. T.}; Al-Khater, M.; Al-Saadi, A. A. Accelerated screening of hetero dual-atom transition metal--decorated B$_{12}$N$_{12}$ nanocages for hydrogen evolution via DFT and machine learning. \textit{Fuel}, under review.
+\item \textbf{Bouzidi, M. T.}; Saleh, T. A. Leakage-free composition-based machine learning of thermodynamic, electronic, and oxygen-defect properties in ABO$_3$ perovskite oxides with DFT validation. \textit{JACS Au}, submitted.
+\end{enumerate}
+\textbf{Preprint}
+\begin{enumerate}[resume]
+\item Roy, A.; et al. (including \textbf{Bouzidi, M. T.}). From knowledge to action: Outcomes of the 2025 Large Language Model (LLM) Hackathon for Applications in Materials Science and Chemistry. \textit{arXiv} \textbf{2026}, \href{https://arxiv.org/abs/2605.03205}{2605.03205}. My contribution: CaMEL-RAG, a retrieval-augmented generation framework for catalytic screening (Section 42).
+\end{enumerate}
+\endgroup
+
+\sect{Technical Skills}
+\textbf{Electrocatalysis (computational):} DFT descriptors for the hydrogen and oxygen evolution reactions (adsorption energetics of supported transition-metal sites) [1, 2, 5].\\
+\textbf{Membranes and ionic environments:} Machine learning of the nanofiltration performance of polyamide membranes modified with graphene oxide [3]; COSMO-RS screening and atomistic simulation of ionic liquids interacting with a porous host [4].\\
+\textbf{Machine learning and computational chemistry and materials science:} Periodic DFT (VASP, CP2K, AMS BAND) and molecular DFT (Gaussian 16, ORCA, AMS ADF); classical MD and grand canonical Monte Carlo (LAMMPS, iRASPA); COSMO-RS. Composition-based property prediction with leakage-controlled (chemistry-holdout) validation, applicability domains and conformal uncertainty; DFT re-checks of model rankings; symbolic regression (feyn, PySR); application of pretrained MACE and UMA interatomic potentials; retrieval-augmented LLM tools (CaMEL-RAG).\\
+\textbf{Scientific computing and automation:} Linux, Bash, HPC job management, parallel and GPU calculations, scripted workflows for automated calculation, data extraction and screening; code on GitHub.\\
+\textbf{Languages:} Arabic, English, French.
+
+\enlargethispage{2\baselineskip}
+\sect{Conferences}
+ACS Spring 2026, Atlanta, USA, March 2026 (abstract accepted). Attended: RSC AI in Chemistry Symposium, Cambridge (September 2025); AI4X, NUS Singapore (July 2025); RSC/E-MRS Bridging Global Science in Qatar (2025).
+\end{document}

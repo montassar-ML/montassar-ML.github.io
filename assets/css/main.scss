@@ -1,0 +1,161 @@
+---
+# Only the main Sass file needs front matter (the dashes are enough)
+---
+@charset "utf-8";
+
+/* Built-in Sass modules you’ll likely use across partials */
+@use "sass:math";
+@use "sass:string";
+
+/* Configure your design tokens BEFORE loading any of your partials.
+   Make sure `_sass/_variables.scss` declares `$max-content-width: 72rem !default;` */
+@use "variables" with (
+  $max-content-width: {{ site.max_width | default:  "930px" }}
+);
+
+/* Your project partials — convert these files to `@use "variables";`
+   (or `@use "variables" as *;`) inside each file and qualify variables if needed. */
+@use "themes";
+@use "layout";
+
+// Core styles organized by usage
+@use "typography";
+@use "navbar";
+@use "footer";
+@use "blog";
+@use "publications";
+@use "components";
+@use "utilities";
+
+// Other specialized styles
+@use "tabs";
+@use "teachings";
+@use "typograms";
+
+/*******************************************************************************
+ * Personal brand: palette and fonts (see the website plan)
+ * Ink blue #0F2A44 · catalyst teal #0E7C7B · copper #C8752A · slate #5B6B7A
+ ******************************************************************************/
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Source+Serif+4:opsz,wght@8..60,500;8..60,600;8..60,700&display=swap");
+
+:root {
+  --brand-ink: #0F2A44;
+  --brand-teal: #0E7C7B;
+  --brand-copper: #C8752A;
+  --brand-slate: #5B6B7A;
+  --global-bg-color: #FFFFFF;
+  --global-text-color: #0F2A44;
+  --global-text-color-light: #5B6B7A;
+  --global-theme-color: #0E7C7B;
+  --global-hover-color: #0B6463;
+  --global-hover-text-color: #FFFFFF;
+  --global-footer-bg-color: #0F2A44;
+  --global-footer-text-color: #C9D4DE;
+  --global-footer-link-color: #FFFFFF;
+  --global-card-bg-color: #F7F9FA;
+  --global-highlight-color: #A85A1C;
+  --global-divider-color: rgba(15, 42, 68, 0.12);
+}
+
+html[data-theme="dark"] {
+  --brand-teal: #5FD4C9;
+  --brand-copper: #E8A15C;
+  --global-bg-color: #0B1620;
+  --global-text-color: #E6EDF3;
+  --global-text-color-light: #9AA8B5;
+  --global-theme-color: #5FD4C9;
+  --global-hover-color: #8AE3DA;
+  --global-hover-text-color: #0B1620;
+  --global-footer-bg-color: #07101A;
+  --global-footer-text-color: #9AA8B5;
+  --global-footer-link-color: #E6EDF3;
+  --global-card-bg-color: #12212E;
+  --global-highlight-color: #E8A15C;
+  --global-divider-color: #22384B;
+}
+
+body {
+  font-family: "Inter", system-ui, -apple-system, "Segoe UI", sans-serif;
+  line-height: 1.65;
+}
+
+h1, h2, h3, h4, .post-title, .card-title, .navbar-brand, .page-title {
+  font-family: "Source Serif 4", Georgia, serif;
+  letter-spacing: -0.01em;
+}
+
+code, pre, kbd, .font-mono {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+}
+
+/* Identity line under the name on the home page */
+.post-header .desc,
+.post-description {
+  color: var(--global-text-color-light);
+  font-size: 1.15rem;
+}
+
+/* Thin copper rule under section headings, the brand accent */
+.post h2::after,
+.publications h2.bibliography::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 3px;
+  margin-top: 0.35rem;
+  background: var(--brand-copper);
+  border-radius: 2px;
+}
+
+/* Research cards */
+.projects .card {
+  border: 1px solid var(--global-divider-color);
+  border-radius: 10px;
+  overflow: hidden;
+}
+.projects .card-img-top {
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.projects h2.category {
+  text-transform: none;
+  font-size: 1.4rem;
+}
+
+.profile .more-info, .more-info p {
+  font-family: "Inter", system-ui, sans-serif;
+  color: var(--global-text-color-light);
+}
+.abbr .badge, .abbr .badge *,
+.publications .abbr .badge a,
+.publications .abbr .badge div {
+  color: #FFFFFF !important;
+  font-weight: 600;
+}
+strong, b { font-weight: 600; }
+
+.projects .card-title {
+  font-size: 1.3rem;
+  line-height: 1.3;
+  margin-bottom: 0.5rem;
+}
+.projects .card-title::after { display: none !important; }
+.projects .card-text { font-size: 0.95rem; color: var(--global-text-color-light); }
+.projects a > h2.category,
+.projects h2.category {
+  color: var(--global-text-color) !important;
+  text-align: left !important;
+  font-size: 1.5rem !important;
+  opacity: 1 !important;
+}
+
+.publications h2.bibliography {
+  color: var(--global-text-color) !important;
+  text-align: left !important;
+  font-size: 1.5rem !important;
+  border-top: none !important;
+}
+@media (max-width: 576px) {
+  .profile { max-width: 220px; margin: 0 auto 1rem auto; float: none !important; }
+  .profile .more-info { text-align: center; }
+}
